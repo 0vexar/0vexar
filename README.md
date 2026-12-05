@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sean
 
 ### 🎓 10th Grade Student | Class of 2029 | Cybersecurity & AI Enthusiast
-I'm a high school student based in PA with a passion for computers, low-level systems, and digital photography. Currently closing the gap from creative projects to actual technical security and machine learning.
+I'm a high school student based in PA with a passion for computers, low-level systems, and digital photography.
 
 ---
 
@@ -23,9 +23,9 @@ I'm a high school student based in PA with a passion for computers, low-level sy
 
 ### 📈 What Am I Doing?
 
-- **🧠 Currently Learning:** **Requests**, **BeautifulSoup** and **Textual** Python libraries
-- **🛡️ Cybersecurity:** Analyzing packets and practicing on **picoCTF** and **TryHackMe**.
-- **🎯 Future Goals:** Applying to **Carnegie Mellon University (CMU)** for CS/Cybersecurity.
+- **🧠 Currently Learning:** Honing Python skills
+- **🛡️ Cybersecurity:** Analyzing packets and practicing on **picoCTF**, **Boot.dev** and **TryHackMe**.
+- **🎯 Future Goals:** Applying to university for CS/Cybersecurity.
 - **🏗️ Want to Learn:** C++, CUDA Programming, and Malware Analysis.
 - 🔭 **Working on:** [Command-line native weather app](https://github.com/0vexar/WeatherCLIpy) & [Boot.dev](https://www.boot.dev/)
 
